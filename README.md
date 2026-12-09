@@ -188,11 +188,11 @@ http://127.0.0.1:5000/
 
 | Parameter | Example |
 |----------|--------|
-| Air Temperature | 600 K |
-| Process Temperature | 610 K |
-| Rotational Speed | 1800 rpm |
-| Torque | 100 Nm |
-| Tool Wear | 700 min |
+| Air Temperature | 300 K |
+| Process Temperature | 310 K |
+| Rotational Speed | 1500 rpm |
+| Torque | 40 Nm |
+| Tool Wear | 100 min |
 | Machine Type | Type M |
 
 ---
